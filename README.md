@@ -31,4 +31,4 @@ npx playwright install chromium
 npx playwright test
 ```
 
-Levantan la página con `apps/e2e/serve.mjs`, que la sirve bajo `/miga/`. Con `APP_URL` corren contra otra URL, por ejemplo la publicada.
+Levantan la página con `apps/e2e/serve.mjs`; uno de los tests la pide bajo `/miga/` para comprobar que cada recurso carga con rutas relativas. Con `APP_URL` corren contra otra URL, por ejemplo la publicada.
