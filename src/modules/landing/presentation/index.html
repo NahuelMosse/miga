@@ -1,196 +1,229 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es-AR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Miga · Panadería de masa madre en Villa Crespo</title>
-  <meta name="description" content="Pan de masa madre con 48 horas de fermentación en Villa Crespo. Mirá la lista de hoy con precios, pedí por WhatsApp y retirá en Thames 1050.">
-  <meta name="theme-color" content="#3d0012">
-  <link rel="preload" as="image" href="assets/sourdough-loaf.jpg" fetchpriority="high">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <script src="main.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Panadería de masa madre en Palermo, Buenos Aires | Miga</title>
+<meta name="description" content="Pan de masa madre en Palermo, de martes a domingo de 8 a 20. Elegí los panes del fin de semana, mandanos la bolsa por WhatsApp y pasá a buscarla.">
+<meta name="theme-color" content="#FFB30F">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:title" content="La miga no se saca. Panadería de masa madre en Palermo">
+<meta property="og:description" content="De martes a domingo, de 8 a 20. Encargá los panes del fin de semana por WhatsApp.">
+<meta property="og:image" content="https://nahuelmosse.github.io/miga/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Una mano moja miga de pan en la yema de un huevo frito">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preload" href="assets/fonts/sansita-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/chivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/miga.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Bakery","name":"Miga","description":"Panadería de masa madre en Palermo, Buenos Aires.","address":{"@type":"PostalAddress","addressLocality":"Palermo","addressRegion":"Buenos Aires","addressCountry":"AR"},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"08:00","closes":"20:00"}}
+</script>
+<script src="assets/miga.js" defer></script>
 </head>
-<body>
-  <svg width="0" height="0" class="sprite" aria-hidden="true" focusable="false">
-    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4.5 19.5l1.2-3.6A8 8 0 1 1 8.6 18.6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 10.5h6M9 13.5h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
-    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6.1-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.9 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="9.8" r="2.3" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h13M13 6.5l5.5 5.5-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  </svg>
+<body data-whatsapp="">
+<a class="skip" href="#encargar">Ir al encargue</a>
 
-  <header class="topbar" data-topbar>
-    <a class="wordmark" href="#inicio" aria-label="Miga, volver al inicio">Miga</a>
-    <a class="topbar__order" href="https://wa.me/5491100000000?text=Hola%20Miga!%20Quiero%20pedir%20para%20retirar%3A%20" target="_blank" rel="noopener">Pedir por WhatsApp</a>
-  </header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="bug" viewBox="-20 -20 1128 1040"><path fill="currentColor" fill-rule="evenodd" d="M262 104C430 40 640 0 785 0C930 0 990 112 1040 240C1072 322 1090 398 1088 470C1082.3 614.3 945.1 691.9 785.8 729.3L835.9 837.3L910.8 796.4Q916.1 793.6 921.8 791.8Q927.5 790 933.5 789.3Q939.5 788.7 945.5 789.2Q951.4 789.8 957.2 791.5Q963 793.2 968.3 796Q973.6 798.7 978.3 802.5Q983 806.3 986.8 810.9Q990.7 815.5 993.6 820.8Q996.4 826.1 998.2 831.8Q1000 837.5 1000.7 843.5Q1001.3 849.5 1000.8 855.5Q1000.2 861.4 998.5 867.2Q996.8 873 994 878.3Q991.3 883.6 987.5 888.3Q983.7 893 979.1 896.8Q974.5 900.7 969.2 903.6L837.2 975.6Q835.5 976.5 833.7 977.3Q828.2 979.9 822.4 981.3Q816.5 982.7 810.5 982.9Q804.5 983.2 798.6 982.3Q792.7 981.3 787 979.3Q781.4 977.2 776.3 974.1Q771.1 971 766.7 966.9Q762.3 962.8 758.7 958Q755.2 953.1 752.7 947.7L664.6 757.8C577 779.1 487.3 799.3 389.9 800L383.1 876L385 876Q391.1 876 397.1 877.2Q403.1 878.4 408.7 880.7Q414.4 883.1 419.4 886.4Q424.5 889.8 428.8 894.2Q433.2 898.5 436.6 903.6Q439.9 908.6 442.3 914.3Q444.6 919.9 445.8 925.9Q447 931.9 447 938Q447 944.1 445.8 950.1Q444.6 956.1 442.3 961.7Q439.9 967.4 436.6 972.4Q433.2 977.5 428.8 981.8Q424.5 986.2 419.4 989.6Q414.4 992.9 408.7 995.3Q403.1 997.6 397.1 998.8Q391.1 1000 385 1000L210 1000Q203.9 1000 197.9 998.8Q191.9 997.6 186.3 995.3Q180.6 992.9 175.6 989.6Q170.5 986.2 166.2 981.8Q161.8 977.5 158.4 972.4Q155.1 967.4 152.7 961.7Q150.4 956.1 149.2 950.1Q148 944.1 148 938Q148 931.9 149.2 925.9Q150.4 919.9 152.7 914.3Q155.1 908.6 158.4 903.6Q161.8 898.5 166.2 894.2Q170.5 889.8 175.6 886.4Q180.6 883.1 186.3 880.7Q191.9 878.4 197.9 877.2Q203.9 876 210 876L262.6 876L270.1 791.5C143.7 771.5 51.9 715.6 16 622C-8 560 0 482 30 442C45 421.6 64.6 424.3 87.5 427.5C98.3 429 109.9 430.6 122 430C196 426 252 366 250 292C249.5 256.6 234 232.7 220.3 211.7C208.5 193.5 198.1 177.5 200 158C203 128 230 116 262 104ZM560 216C454 216 368 302 368 408C368 514 454 600 560 600C666 600 752 514 752 408C752 302 666 216 560 216ZM666.2 328C710.4 328 746.2 363.8 746.2 408C746.2 452.2 710.4 488 666.2 488C622 488 586.2 452.2 586.2 408C586.2 363.8 622 328 666.2 328ZM838 66C813.7 66 794 85.7 794 110C794 134.3 813.7 154 838 154C862.3 154 882 134.3 882 110C882 85.7 862.3 66 838 66ZM935 185C918.4 185 905 198.4 905 215C905 231.6 918.4 245 935 245C951.6 245 965 231.6 965 215C965 198.4 951.6 185 935 185Z"/></symbol></svg>
 
-  <main>
-    <section class="hero" id="inicio" data-section>
-      <div class="hero__stage">
-        <img class="hero__photo" src="assets/sourdough-loaf.jpg" width="1400" height="1050" alt="Hogaza de masa madre recién horneada, con la corteza oscura y abierta en el corte" fetchpriority="high">
-        <div class="hero__card">
-          <h1 class="hero__title">
-            <span class="line"><span>Pan de masa madre</span></span>
-            <span class="line"><span>de 48 horas</span></span>
-          </h1>
-          <div class="hero__body">
-            <p class="hero__lead">Panadería de masa madre en Villa Crespo. Pedí por WhatsApp y retirá en el local.</p>
-            <span class="sr-only" id="facts-label">Datos del local</span>
-            <ul class="hero__facts" aria-labelledby="facts-label">
-              <li>Thames 1050, CABA</li>
-              <li>Mar a sáb 8 a 20</li>
-              <li>Dom 8 a 14 · lun cerrado</li>
-            </ul>
-          </div>
-          <div class="hero__actions">
-            <a class="btn btn--accent" href="https://wa.me/5491100000000?text=Hola%20Miga!%20Quiero%20pedir%20para%20retirar%3A%20" target="_blank" rel="noopener" data-hero-cta>
-              <svg class="btn__icon" aria-hidden="true"><use href="#i-chat"/></svg>
-              Pedir por WhatsApp
-            </a>
-            <a class="link-arrow" href="#lista">Ver la lista de hoy <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          </div>
-        </div>
+<header class="top">
+  <a class="mark" href="#inicio"><img src="assets/miga.svg" width="166" height="56" alt="Miga, volver al inicio"></a>
+  <nav class="nav" aria-label="Secciones">
+    <a href="#mojar">Mojar</a>
+    <a href="#encargar">Encargar</a>
+    <a href="#horarios">Horarios</a>
+  </nav>
+</header>
+
+<main id="inicio">
+
+<section class="hero" aria-labelledby="t-hero">
+  <div class="plate" data-plate data-frame="0">
+    <picture>
+      <source media="(max-width: 600px)" type="image/avif" srcset="assets/img/hero-tall-0-640.avif 640w, assets/img/hero-tall-0-1024.avif 1024w" sizes="100vw">
+      <source media="(max-width: 600px)" type="image/webp" srcset="assets/img/hero-tall-0-640.webp 640w, assets/img/hero-tall-0-1024.webp 1024w" sizes="100vw">
+      <source type="image/avif" srcset="assets/img/hero-0-1024.avif 1024w, assets/img/hero-0-1536.avif 1536w" sizes="100vw">
+      <img src="assets/img/hero-0-1536.webp" width="1536" height="1024" fetchpriority="high" alt="Una mano hunde un pedazo de miga en la yema de un huevo frito, sobre un plato enlozado">
+    </picture>
+    <picture class="wide">
+      <source type="image/avif" srcset="assets/img/hero-1-1024.avif 1024w, assets/img/hero-1-1536.avif 1536w" sizes="100vw">
+      <img src="assets/img/hero-1-1536.webp" width="1536" height="1024" alt="">
+    </picture>
+    <picture>
+      <source media="(max-width: 600px)" type="image/avif" srcset="assets/img/hero-tall-2-640.avif 640w, assets/img/hero-tall-2-1024.avif 1024w" sizes="100vw">
+      <source media="(max-width: 600px)" type="image/webp" srcset="assets/img/hero-tall-2-640.webp 640w, assets/img/hero-tall-2-1024.webp 1024w" sizes="100vw">
+      <source type="image/avif" srcset="assets/img/hero-2-1024.avif 1024w, assets/img/hero-2-1536.avif 1536w" sizes="100vw">
+      <img src="assets/img/hero-2-1536.webp" width="1536" height="1024" alt="">
+    </picture>
+    <button class="dip" type="button" data-dip aria-label="Mojar otra vez"></button>
+  </div>
+  <div class="hero-text">
+    <h1 id="t-hero" aria-label="La miga no se saca."><span aria-hidden="true">La m<span class="i">ı<span class="seat"><svg class="dot" data-dot><use href="#bug"/></svg></span></span>ga<br>no se saca.</span></h1>
+    <p class="lead"><span>Panadería de masa madre en Palermo.</span> <span>Martes a domingo, de 8 a 20.</span></p>
+    <a class="btn" href="#encargar">Encargar para el finde</a>
+  </div>
+</section>
+
+<section class="name" aria-labelledby="t-name">
+  <picture>
+    <source media="(max-width: 900px)" type="image/avif" srcset="assets/img/miga-afuera-alta-900.avif">
+    <source media="(max-width: 900px)" type="image/webp" srcset="assets/img/miga-afuera-alta-900.webp">
+    <source type="image/avif" srcset="assets/img/miga-afuera-1024.avif 1024w, assets/img/miga-afuera-1536.avif 1536w" sizes="100vw">
+    <img src="assets/img/miga-afuera-1536.webp" width="1536" height="1274" fetchpriority="low" alt="Un pan ahuecado y, al lado, toda la miga que le sacaron, con una bolita ya hecha">
+  </picture>
+  <div class="name-text">
+    <h2 id="t-name">Nos llamamos<br>como lo que dejás.</h2>
+    <p>Es la parte que se arranca, se hace bolita y queda al lado del plato. La hacemos con masa madre, abierta y húmeda, para que llegue a la salsa.</p>
+  </div>
+</section>
+
+<section class="sauces" id="mojar" aria-labelledby="t-sauces">
+  <h2 id="t-sauces">¿Qué hay<br>para mojar?</h2>
+  <fieldset class="picker">
+    <legend class="sr">Elegí la salsa</legend>
+    <label><input type="radio" name="salsa" value="tuco" checked><img src="assets/img/trozo-tuco.webp" width="420" height="468" loading="lazy" alt=""><span>Tuco</span></label>
+    <label><input type="radio" name="salsa" value="chimi"><img src="assets/img/trozo-chimi.webp" width="420" height="433" loading="lazy" alt=""><span>Chimichurri</span></label>
+    <label><input type="radio" name="salsa" value="beet"><img src="assets/img/trozo-beet.webp" width="420" height="462" loading="lazy" alt=""><span>Remolacha</span></label>
+    <label><input type="radio" name="salsa" value="yema"><img src="assets/img/trozo-yema.webp" width="420" height="481" loading="lazy" alt=""><span>Yema</span></label>
+  </fieldset>
+  <div class="fields">
+    <article class="field tuco">
+      <picture>
+        <source media="(max-width: 900px)" type="image/avif" srcset="assets/img/mojar-tuco-sq-860.avif">
+        <source media="(max-width: 900px)" type="image/webp" srcset="assets/img/mojar-tuco-sq-860.webp">
+        <source type="image/avif" srcset="assets/img/mojar-tuco-1024.avif 1024w, assets/img/mojar-tuco-1536.avif 1536w" sizes="100vw">
+        <img src="assets/img/mojar-tuco-1536.webp" width="1536" height="1024" loading="lazy" alt="Una olla de tuco con un pedazo de hogaza adentro">
+      </picture>
+      <div class="field-text">
+        <h3>Hogaza de campo</h3>
+        <p>La corteza aguanta el fondo de la olla. Se pasa antes de servir los fideos, cuando no mira nadie.</p>
+        <button class="btn" type="button" data-add="hogaza">A la bolsa</button>
       </div>
-    </section>
-
-    <section class="list" id="lista" data-section aria-labelledby="lista-title">
-      <div class="wrap list__grid">
-        <div class="list__intro reveal">
-          <h2 class="h2" id="lista-title">Hoy en el mostrador</h2>
-          <p class="lead">Horneamos todos los días y lo que se termina, se termina. Estos son los precios de hoy.</p>
-          <figure class="plate plate--crumb">
-            <img src="assets/sourdough-crumb.jpg" width="1200" height="1200" decoding="async" alt="Miga abierta y alveolada de una hogaza cortada al medio">
-          </figure>
-        </div>
-
-        <div class="list__ticket-col">
-          <article class="ticket reveal" aria-label="Lista del día">
-            <header class="ticket__head">
-              <span>Miga</span>
-              <time datetime="2026-11-07">Sábado 7 de noviembre</time>
-            </header>
-            <p class="ticket__stamp">Masa del jueves 5, horno del sábado 7: 48 h</p>
-
-            <h3 class="ticket__group">Panes</h3>
-            <ul class="ticket__rows">
-              <li class="row"><span class="row__name">Hogaza de masa madre<small>1 kg, corteza oscura</small></span><span class="row__dots" aria-hidden="true"></span><span class="row__price">$5.200</span></li>
-              <li class="row"><span class="row__name">Hogaza integral<small>1 kg, harina integral de trigo</small></span><span class="row__dots" aria-hidden="true"></span><span class="row__price">$5.600</span></li>
-              <li class="row"><span class="row__name">Pan de centeno y semillas<small>800 g, girasol, lino y sésamo</small></span><span class="row__dots" aria-hidden="true"></span><span class="row__price">$6.100</span></li>
-              <li class="row"><span class="row__name">Pan de campo<small>750 g, miga cerrada para tostar</small></span><span class="row__dots" aria-hidden="true"></span><span class="row__price">$4.800</span></li>
-              <li class="row"><span class="row__name">Baguette de masa madre<small>300 g, la sacamos a las 11</small></span><span class="row__dots" aria-hidden="true"></span><span class="row__price">$2.800</span></li>
-              <li class="row"><span class="row__name">Focaccia de romero<small>porción, aceite de oliva y sal gruesa</small></span><span class="row__dots" aria-hidden="true"></span><span class="row__price">$3.400</span></li>
-            </ul>
-
-            <h3 class="ticket__group">Facturas</h3>
-            <ul class="ticket__rows">
-              <li class="row"><span class="row__name">Medialuna de manteca<small>la unidad</small></span><span class="row__dots" aria-hidden="true"></span><span class="row__price">$900</span></li>
-              <li class="row"><span class="row__name">Vigilante de membrillo<small>la unidad</small></span><span class="row__dots" aria-hidden="true"></span><span class="row__price">$1.100</span></li>
-              <li class="row"><span class="row__name">Cañoncito de dulce de leche<small>la unidad</small></span><span class="row__dots" aria-hidden="true"></span><span class="row__price">$1.300</span></li>
-              <li class="row"><span class="row__name">Palmerita glaseada<small>la unidad</small></span><span class="row__dots" aria-hidden="true"></span><span class="row__price">$1.200</span></li>
-              <li class="row"><span class="row__name">Bola de fraile con crema<small>la unidad</small></span><span class="row__dots" aria-hidden="true"></span><span class="row__price">$1.400</span></li>
-            </ul>
-
-            <a class="btn btn--ink btn--block ticket__cta" href="https://wa.me/5491100000000?text=Hola%20Miga!%20Quiero%20pedir%20para%20retirar%3A%20" target="_blank" rel="noopener">
-              <svg class="btn__icon" aria-hidden="true"><use href="#i-chat"/></svg>
-              Pedí de esta lista por WhatsApp
-            </a>
-          </article>
-
-          <div class="plates reveal">
-            <figure class="plate"><img src="assets/facturas-quince-cream-coconut.jpg" width="1400" height="1050" loading="lazy" alt="Facturas con membrillo, crema pastelera y coco sobre una bandeja"></figure>
-            <figure class="plate"><img src="assets/facturas-assorted-rolls.jpg" width="1400" height="1050" loading="lazy" alt="Facturas surtidas, enrolladas y glaseadas, recién salidas del horno"></figure>
-          </div>
-        </div>
+    </article>
+    <article class="field chimi">
+      <picture>
+        <source media="(max-width: 900px)" type="image/avif" srcset="assets/img/mojar-chimi-sq-860.avif">
+        <source media="(max-width: 900px)" type="image/webp" srcset="assets/img/mojar-chimi-sq-860.webp">
+        <source type="image/avif" srcset="assets/img/mojar-chimi-1024.avif 1024w, assets/img/mojar-chimi-1536.avif 1536w" sizes="100vw">
+        <img src="assets/img/mojar-chimi-1536.webp" width="1536" height="1024" loading="lazy" alt="Un bol de chimichurri con un pedazo de baguette mojado">
+      </picture>
+      <div class="field-text">
+        <h3>Baguette</h3>
+        <p>Se parte con la mano mientras sale la carne. El chori puede esperar.</p>
+        <button class="btn" type="button" data-add="baguette">A la bolsa</button>
       </div>
-    </section>
-
-    <section class="order" id="pedir" data-section aria-labelledby="pedir-title">
-      <div class="wrap order__grid">
-        <div class="order__intro reveal">
-          <h2 class="h2" id="pedir-title">Cómo pedir</h2>
-          <p class="lead">Nos escribís, te lo separamos y pasás a buscarlo. Se retira en el local, sin envío.</p>
-          <a class="btn btn--accent order__cta" href="https://wa.me/5491100000000?text=Hola%20Miga!%20Quiero%20pedir%20para%20retirar%3A%20" target="_blank" rel="noopener">
-            <svg class="btn__icon" aria-hidden="true"><use href="#i-chat"/></svg>
-            Pedir por WhatsApp
-          </a>
-          <figure class="plate plate--hands">
-            <img src="assets/hands-kneading-dough.jpg" width="1400" height="935" decoding="async" alt="Manos amasando sobre la mesada enharinada">
-          </figure>
-        </div>
-
-        <span class="sr-only" id="steps-label">Pasos para pedir</span>
-        <ol class="slip reveal" aria-labelledby="steps-label">
-          <li class="slip__step">
-            <p class="slip__head"><span>Elegí</span><span class="slip__dots" aria-hidden="true"></span><span class="slip__when">primero</span></p>
-            <p class="slip__text">Lo que quieras de la lista de hoy.</p>
-          </li>
-          <li class="slip__step">
-            <p class="slip__head"><span>Mandá el WhatsApp</span><span class="slip__dots" aria-hidden="true"></span><span class="slip__when">después</span></p>
-            <p class="slip__text">Con tu nombre, lo que llevás y a qué hora pasás. Te confirmamos al toque.</p>
-          </li>
-          <li class="slip__step">
-            <p class="slip__head"><span>Retirá y pagá</span><span class="slip__dots" aria-hidden="true"></span><span class="slip__when">al final</span></p>
-            <p class="slip__text">En el local, en Thames 1050. Se paga al retirar.</p>
-          </li>
-          <li class="slip__foot">Retiro en el local, sin envío</li>
-        </ol>
+    </article>
+    <article class="field beet">
+      <picture>
+        <source media="(max-width: 900px)" type="image/avif" srcset="assets/img/mojar-beet-sq-860.avif">
+        <source media="(max-width: 900px)" type="image/webp" srcset="assets/img/mojar-beet-sq-860.webp">
+        <source type="image/avif" srcset="assets/img/mojar-beet-1024.avif 1024w, assets/img/mojar-beet-1536.avif 1536w" sizes="100vw">
+        <img src="assets/img/mojar-beet-1536.webp" width="1536" height="1024" loading="lazy" alt="Un plato de hummus de remolacha con un pedazo de pan de centeno">
+      </picture>
+      <div class="field-text">
+        <h3>Pan de centeno</h3>
+        <p>Estamos en Palermo: tenía que haber hummus de remolacha.</p>
+        <button class="btn" type="button" data-add="centeno">A la bolsa</button>
       </div>
-    </section>
-
-    <section class="hours" id="horarios" data-section aria-labelledby="horarios-title">
-      <div class="wrap hours__grid">
-        <div class="hours__intro reveal">
-          <h2 class="h2" id="horarios-title">Horarios</h2>
-          <p class="chip"><span class="chip__dot" aria-hidden="true"></span>Hoy sábado abrimos de 8 a 20</p>
-        </div>
-        <dl class="hours__table reveal">
-          <div class="hours__row is-today"><dt>Martes a sábado</dt><dd>8 a 20</dd></div>
-          <div class="hours__row"><dt>Domingo</dt><dd>8 a 14</dd></div>
-          <div class="hours__row"><dt>Lunes</dt><dd>Cerrado</dd></div>
-        </dl>
+    </article>
+    <article class="field yema">
+      <picture>
+        <source media="(max-width: 900px)" type="image/avif" srcset="assets/img/mojar-yema-sq-860.avif">
+        <source media="(max-width: 900px)" type="image/webp" srcset="assets/img/mojar-yema-sq-860.webp">
+        <source type="image/avif" srcset="assets/img/mojar-yema-1024.avif 1024w, assets/img/mojar-yema-1536.avif 1536w" sizes="100vw">
+        <img src="assets/img/mojar-yema-1536.webp" width="1536" height="1024" loading="lazy" alt="Un huevo frito con un pedazo de pan de molde en la yema">
+      </picture>
+      <div class="field-text">
+        <h3>Pan de molde</h3>
+        <p>Feta gruesa, tostada de un solo lado. El otro queda blando para la yema.</p>
+        <button class="btn" type="button" data-add="molde">A la bolsa</button>
       </div>
-    </section>
+    </article>
+  </div>
+</section>
 
-    <section class="visit" id="donde" data-section aria-labelledby="donde-title">
-      <figure class="visit__photo">
-        <img src="assets/bakery-interior-counter.jpg" width="1400" height="1050" loading="lazy" alt="Mostrador de una panadería con panes en los estantes">
-      </figure>
-      <div class="visit__card reveal">
-        <h2 class="visit__street" id="donde-title">Thames 1050</h2>
-        <p class="visit__area">Dónde queda: Villa Crespo, Buenos Aires (CABA)</p>
-        <p class="visit__note">Retirás acá. No hacemos envíos.</p>
-        <a class="btn btn--ink btn--block" href="https://www.google.com/maps/search/?api=1&amp;query=Thames+1050+Villa+Crespo+Buenos+Aires" target="_blank" rel="noopener">
-          <svg class="btn__icon" aria-hidden="true"><use href="#i-pin"/></svg>
-          Cómo llegar
-        </a>
-      </div>
-    </section>
-  </main>
+<section class="order" id="encargar" aria-labelledby="t-order">
+  <h2 id="t-order">Armá la bolsa<br>del finde.</h2>
 
-  <footer class="back" id="contacto">
-    <div class="back__panel">
-      <div class="back__sign">
-        <h2 class="back__bye">Hasta mañana, vecino.</h2>
-        <p>Si te falta algo del día, escribinos y te lo guardamos.</p>
+  <div class="order-form">
+    <ul class="breads">
+      <li data-bread="hogaza"><img src="assets/img/pan-hogaza.webp" width="556" height="513" loading="lazy" alt=""><h3>Hogaza de campo</h3></li>
+      <li data-bread="baguette"><img src="assets/img/pan-baguette.webp" width="177" height="620" loading="lazy" alt=""><h3>Baguette</h3></li>
+      <li data-bread="centeno"><img src="assets/img/pan-centeno.webp" width="362" height="580" loading="lazy" alt=""><h3>Pan de centeno</h3></li>
+      <li data-bread="molde"><img src="assets/img/pan-molde.webp" width="349" height="517" loading="lazy" alt=""><h3>Pan de molde</h3></li>
+    </ul>
+    <fieldset class="chips" data-days>
+      <legend>¿Qué día pasás?</legend>
+      <label class="chip"><input type="radio" name="dia" value="el sábado" checked><span>Sábado</span></label>
+      <label class="chip"><input type="radio" name="dia" value="el domingo"><span>Domingo</span></label>
+    </fieldset>
+    <fieldset class="chips" data-hours>
+      <legend>¿A qué hora?</legend>
+      <label class="chip"><input type="radio" name="hora" value="entre las 8 y las 10"><span>8 a 10</span></label>
+      <label class="chip"><input type="radio" name="hora" value="entre las 10 y las 13" checked><span>10 a 13</span></label>
+      <label class="chip"><input type="radio" name="hora" value="entre las 13 y las 17"><span>13 a 17</span></label>
+      <label class="chip"><input type="radio" name="hora" value="entre las 17 y las 20"><span>17 a 20</span></label>
+    </fieldset>
+  </div>
+
+  <div class="order-bag">
+    <div class="bag" data-bag>
+      <img class="bag-back" src="assets/img/bolsa-fondo.webp" width="1000" height="856" loading="lazy" alt="Bolsa blanca de panadería">
+      <div class="bag-loaves" data-loaves></div>
+      <img class="bag-front" src="assets/img/bolsa-frente.webp" width="1000" height="856" loading="lazy" alt="">
+      <div class="bag-note" data-note aria-live="polite">
+        <p>Hola, Miga. Quiero encargar panes para el fin de semana.</p>
+        <p>¿Cuánto es?</p>
       </div>
-      <ul class="back__links">
-        <li><a href="https://wa.me/5491100000000?text=Hola%20Miga!%20Quiero%20pedir%20para%20retirar%3A%20" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-chat"/></svg>WhatsApp · 11 0000-0000</a></li>
-        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Thames+1050+Villa+Crespo+Buenos+Aires" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Thames 1050, Villa Crespo</a></li>
-        <li><a href="#horarios"><svg aria-hidden="true"><use href="#i-arrow"/></svg>Mar a sáb 8 a 20 · dom 8 a 14</a></li>
-      </ul>
     </div>
-    <div class="back__fine">
-      <p>Miga · Panadería de masa madre · Thames 1050, Villa Crespo, CABA</p>
-      <p>Fotos: Agelaia, Angel Ganev, Shixart1985, Horacio Cambeiro, Kgbo · Wikimedia Commons (CC BY / CC BY-SA). No son del local.</p>
-    </div>
-  </footer>
+    <a class="btn big" data-send href="https://wa.me/?text=Hola%2C%20Miga.%20Quiero%20encargar%20panes%20para%20el%20fin%20de%20semana.%20%C2%BFCu%C3%A1nto%20es%3F" target="_blank" rel="noopener">Mandar por WhatsApp</a>
+  </div>
+</section>
 
-  <aside class="orderbar" data-orderbar aria-label="Pedido rápido">
-    <a class="btn btn--accent btn--block" href="https://wa.me/5491100000000?text=Hola%20Miga!%20Quiero%20pedir%20para%20retirar%3A%20" target="_blank" rel="noopener">
-      <svg class="btn__icon" aria-hidden="true"><use href="#i-chat"/></svg>
-      Pedir por WhatsApp
-    </a>
-  </aside>
+<section class="week" id="horarios" aria-labelledby="t-week">
+  <h2 id="t-week">Martes a domingo,<br>de 8 a 20.</h2>
+  <p class="state" data-state>Hora de Buenos Aires</p>
+  <ol class="days" data-week>
+    <li data-day="2"><div><img src="assets/img/feta-1.webp" width="420" height="868" loading="lazy" alt=""></div><span>Martes</span></li>
+    <li data-day="3"><div><img src="assets/img/feta-2.webp" width="420" height="848" loading="lazy" alt=""></div><span>Miércoles</span></li>
+    <li data-day="4"><div><img src="assets/img/feta-3.webp" width="420" height="867" loading="lazy" alt=""></div><span>Jueves</span></li>
+    <li data-day="5"><div><img src="assets/img/feta-4.webp" width="420" height="886" loading="lazy" alt=""></div><span>Viernes</span></li>
+    <li data-day="6"><div><img src="assets/img/feta-5.webp" width="420" height="856" loading="lazy" alt=""></div><span>Sábado</span></li>
+    <li data-day="0"><div><img src="assets/img/feta-6.webp" width="420" height="875" loading="lazy" alt=""></div><span>Domingo</span></li>
+  </ol>
+  <p class="monday" data-day="1"><span class="line" data-line aria-hidden="true"><svg style="--k:0.42;--n:0"><use href="#bug"/></svg><svg style="--k:0.66;--n:1"><use href="#bug"/></svg><svg style="--k:1;--n:2"><use href="#bug"/></svg></span><span>Los lunes quedan las migas.</span></p>
+</section>
+
+<section class="walk" aria-labelledby="t-walk">
+  <h2 id="t-walk">La punta no llega a&nbsp;casa.</h2>
+  <picture>
+    <source media="(max-width: 900px)" type="image/avif" srcset="assets/img/vereda-alta-785.avif">
+    <source media="(max-width: 900px)" type="image/webp" srcset="assets/img/vereda-alta-785.webp">
+    <source type="image/avif" srcset="assets/img/vereda-1024.avif 1024w, assets/img/vereda-1536.avif 1536w" sizes="(min-width: 901px) 76vw, 100vw">
+    <img src="assets/img/vereda-1536.webp" width="1536" height="1024" loading="lazy" alt="Una mujer camina por la vereda con una bolsa de pan y se va comiendo la punta de la baguette; un perro la mira">
+  </picture>
+  <div class="walk-text">
+    <svg class="sparrow" viewBox="0 0 1247 785" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M856.6 779.1C847.3 773 850.1 760.4 863.3 748.2C869.9 742.2 869.2 740.2 861.8 743.4C860 744.1 856 745.6 853 746.5C850 747.5 842.1 751 835.5 754.3C814.6 764.9 801.2 761.5 803.5 746.4C804.2 741.6 803.5 741.2 796.1 741.9C792.8 742.2 778.9 751.1 763 763C734.4 784.6 713.4 772.4 736.3 747.5C739.6 743.9 742 740.7 741.7 740.4C740.5 739.1 720.5 745.8 708.5 751.5C694.8 758.1 689.9 758 684.3 751.2C669.1 732.7 713.1 706.2 763.5 703.4C776.7 702.6 775.8 703.3 783.9 688.6C785.7 685.4 788.4 680.7 789.9 678.1C791.4 675.6 792.9 672.8 793.3 672C793.7 671.2 794.8 669.3 795.8 667.8C802.6 657.1 808.6 646.9 813 638.5C815.9 633.1 819.1 627.3 820.1 625.6C825.2 617.3 825.2 617.4 816.2 614.4C812.5 613.1 807 611.2 804 610C801 608.8 797.4 607.5 796 607C786.7 604 767.5 594.6 755 587C750.9 584.5 745.3 581.1 742.6 579.5C713.6 562 668.5 517.2 658 495.5C657.7 495 655.7 491.8 653.6 488.5C649.3 481.9 636.4 456.6 633 448C631.8 445 630.4 441.4 629.8 440C626.8 432.5 621 412.3 618.3 400C613.2 376.5 611.2 332.7 614.5 314.5C618.2 293.8 616.9 288.3 604 271C600.9 266.9 596.4 260.4 594 256.7C588.8 248.8 590.9 249.4 566 248C509.1 244.9 507 244.6 504.1 238.4C500.2 229.7 528.4 195.9 558.6 173.2C564.7 168.7 564.9 168.3 565 164C565.1 157.7 567.7 141.2 570.9 127.5C579 92.3 615.3 44.2 644 30.7C644.8 30.3 646.9 29.1 648.5 28C659.3 21.1 682.9 12 699 8.7C736 0.9 765.2 3.6 804.6 18.3C809.9 20.3 823.3 27.4 828.8 31.1C831.2 32.7 833.3 34 833.6 34C838.3 34 870 64.4 881.6 80C892.3 94.4 907 120.7 907 125.4C907 126.2 907.4 127.1 908 127.5C908.5 127.8 909.4 129.5 909.9 131.3C910.4 133.1 911.8 137 913 140C915.5 146.5 917.9 153.8 921 163.7C923 170.3 929.7 178 933.5 178C936 178 964.7 200.5 985 218.5C1013.8 243.9 1052.5 292.2 1078.5 335.2C1079 336.1 1082 341.1 1085.2 346.2C1092.3 357.9 1096.5 365.6 1103.6 379.5C1106.6 385.6 1109.5 391.2 1110 392C1111.5 394.6 1126 425.8 1126 426.5C1126 426.8 1127.4 430 1129.1 433.7C1135.5 447.9 1136.4 450.4 1141 463.5C1142.7 468.4 1144.8 474.3 1145.6 476.5C1146.4 478.8 1147 481.3 1147 482.2C1147 483.2 1147.6 485.4 1148.4 487.2C1149.7 490.4 1150.3 492.5 1153.6 505.5C1160.1 531.7 1159.3 541.6 1149.8 552.8C1148.3 554.6 1147 556.5 1147 556.9C1147 557.9 1171.8 584.8 1189 602.5C1223.2 637.7 1241.2 659.8 1242.7 668.6C1245.4 684.4 1204.5 706 1172.1 706C1150 706 1136.2 699.3 1106 674.1C1099.7 668.8 1091.7 662.2 1088.2 659.5C1069.5 644.8 1061.6 638.3 1046.9 625.9C1032.7 614 1034.7 614.5 1018.3 618.4C1000.7 622.6 988.3 625 984.5 625C977.6 625 974.3 626.8 972 631.8C970.8 634.4 968.5 639.2 967 642.5C964 648.9 960 657.7 956.8 665C955.8 667.5 954.3 670.9 953.5 672.5C952.8 674.1 950.1 680.7 947.5 687C944.9 693.3 941.9 700.6 940.8 703.2C938.2 709 938.8 710.6 943.9 712C946.1 712.6 948.2 713.5 948.5 714C948.8 714.6 949.8 715 950.6 715C952.5 715 968.7 723 975.5 727.2C1000.9 743.2 987.9 768.3 960.8 755.7C955.7 753.3 949 750.5 946 749.5C943 748.6 939.5 747.4 938.2 746.9C929 743.4 922 743 917.7 745.8C911.7 749.6 886.1 768.8 882.5 772C873.7 780 862.6 783.1 856.6 779.1ZM111.5 761.1C86.9 752.2 80 724.9 98 707C106.2 698.7 111.7 697 129.7 697C147.4 697 145.9 699.8 146.1 668.5C146.3 639.9 146.3 640 139.7 640C135.3 640 118.2 636.1 104.5 631.9C65.3 620 32.8 595.2 18 566C16.8 563.5 15.2 560.4 14.5 559C6.6 543.2 2.4 512.7 5.9 496.9C11.2 473.4 16.4 469.1 39.5 469C99.5 468.9 125.2 405.6 83.4 361.1C63.7 340.2 63.1 322.3 81.8 310.6C91.1 304.8 124.1 289.6 135 286C136.4 285.5 140 284.2 143 283C150 280.3 164.6 275.1 168.5 274C185.4 269 194.2 266.6 211.5 262.5C219.8 260.5 229 258.2 232 257.5C240.4 255.4 263.5 251.4 284.5 248.4C303.9 245.6 347 245.8 357.1 248.7C380.5 255.3 395.3 264.2 412.6 282.1C422.2 292.1 437.8 312.5 445.5 325.2C463.6 355.1 469.6 366.6 476.4 384C477.4 386.5 478.7 389.4 479.3 390.5C479.8 391.6 480.7 393.8 481.1 395.5C481.5 397.1 482.9 401.6 484.3 405.5C497.8 444.4 499.4 485.5 488.4 511.8C487.6 513.6 487 515.6 487 516.3C487 517.8 480.9 529.6 475.3 538.7C467.2 552.1 450 569.6 435.4 579.5C432.1 581.6 427.9 584.6 426 586.1C419.4 591 400 601.2 386.6 606.6C376 610.9 376.6 607.7 377.4 654.8C377.8 677.1 378.3 695.7 378.6 696C378.9 696.3 388.2 696.8 399.3 697.1C413.6 697.5 420.5 698 423 699.1C453.2 711.6 452.3 751 421.6 761.3C414.2 763.8 341.8 763.8 334.4 761.3C325.5 758.3 318.6 751.8 315 743C313.4 739.1 313.4 741.3 314 677.5C314.6 623.6 317 629.4 295.7 633.8C265.4 640.2 248.1 642.7 227 643.6C207 644.5 209 641.5 209 670.5C209 697.6 208.8 697 215.8 697C229.3 697 244 714.6 244 730.8C244 734.8 243.4 738.7 242.5 740.4C241.7 741.9 241 743.8 241 744.6C241 748 228.6 758.6 222.1 760.8C212.9 763.9 119.9 764.2 111.5 761.1ZM844.5 714.7C854.8 711 861.9 709 864.6 709C865.8 709 869.7 708.4 873.2 707.6C876.7 706.8 884.6 705.9 890.8 705.5C894.5 705.2 898.3 705 902 704.8C902.8 703.1 903.6 701.4 904.4 699.6C905.7 696.8 908.2 690.9 910 686.5C913.2 678.5 914.3 676 917.5 668.5C919.9 663.2 921.4 659.3 923.3 654.5C924.1 652.3 926.5 646.3 928.6 641.2C933.3 629.5 935.6 630.6 901 628.7C884.8 627.8 869.7 626.5 867.6 625.9C863.2 624.7 861.4 626.1 857 634.5C855.9 636.7 852.7 641.9 850 646C847.3 650.1 840.8 660.7 835.5 669.5C830.3 678.3 825.5 686.2 825 687C824.4 687.8 823.5 689.4 823 690.5C822.4 691.6 821.1 693.9 820 695.5C818.9 697.1 817.6 699.5 817.1 700.7C816.6 701.8 815.6 703.1 815.1 703.5C811.7 705.5 814.1 708.6 822.1 712.5C826.5 714.6 830.4 716.8 830.7 717.3C831.5 718.6 836.3 717.7 844.5 714.7ZM297 532.2C326.4 527.2 350.9 505.7 365 472.5C367.3 467.1 369.8 449.8 369.4 442C369.2 437.9 369 433.9 369 433.2C369 430.5 367.4 432.3 364.1 438.5C348.9 468 306.8 467 294.7 436.7C281.7 404.1 320 374.4 349.7 394.1C357.6 399.3 355.3 394.4 344.2 382C303.3 337 225.9 349.3 199.3 405C190.2 424 186.8 452.9 192 467C195.6 476.7 196.5 478.9 199.2 484.4C206.5 499 218.7 512.3 232.5 520.7C236.9 523.4 249.2 529 250.6 529C251.4 529 253 529.5 254.1 530.1C260.5 533.5 282.6 534.6 297 532.2ZM1074.5 524.1C1099.1 519.1 1100.7 511.8 1077.5 510.7C1046.5 509.3 1002.6 499.5 975.5 488C974.4 487.6 967.9 484.8 961 482C942.8 474.3 920.6 462.7 906 453.2C857.4 421.4 822.4 380.2 803.6 332.5C802.3 329.1 799.6 320.5 796.2 309C795.2 305.6 791.6 305.2 789.6 308.2C780.3 322.5 783.3 364 795.6 389C796.8 391.5 799 396 800.4 399C821.3 442.1 871.9 484.7 926 505C930.7 506.8 936.1 508.8 938 509.5C956.1 516.3 994 525 1011.5 526.4C1024.8 527.4 1065.7 526 1074.5 524.1ZM421.8 373.3C436.1 361.8 427.1 340.2 408.9 342.3C395.6 343.9 389.1 359.4 397.3 370.2C403.1 377.8 414.4 379.2 421.8 373.3ZM370.3 323C383.4 317.2 387.7 302.1 379.4 291.2C366.1 273.9 338.6 283.3 340.2 304.7C341.3 319.7 356.6 329 370.3 323ZM680.4 209.5C699.5 204.6 713.5 191.4 719.5 172.3C721.6 165.9 721.4 142 719.2 139.8C718.6 139.2 718 138 718 137.4C718 127.1 693.7 106.8 678.1 104C653.1 99.4 625.7 115.9 619.2 139.4C616.4 149.7 616 151.6 616 156.8C615.9 191.4 647.9 217.6 680.4 209.5ZM641.5 196.4C636.2 194.5 630.3 188.6 627.4 182.5C616.1 158.7 644.4 138 664 155.7C683.9 173.6 666.2 205.4 641.5 196.4Z"/></svg>
+    <p>El pan caliente no viaja por mensaje: conviene venir. Estamos en Palermo, Buenos Aires.</p>
+    <a class="btn yolk" data-where href="https://wa.me/?text=Hola%2C%20Miga.%20%C2%BFMe%20pas%C3%A1s%20la%20ubicaci%C3%B3n%20del%20local%3F" target="_blank" rel="noopener">Pedir la ubicación</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-row">
+    <h2 class="foot-ask">¿Y el domingo,<br>con qué mojás?</h2>
+    <a class="btn big" href="#encargar">Encargar para el finde</a>
+    <p>Miga, panadería de masa madre<br>Palermo, Buenos Aires<br>Martes a domingo, de 8 a 20</p>
+  </div>
+  <div class="foot-rise" data-rise><svg class="foot-mark" aria-hidden="true" viewBox="-10 -140 4300 1453" fill="currentColor" fill-rule="evenodd"><path d="M74.5 1298.1C43.8 1294.1 24.5 1277.4 11.2 1243.5C9.4 1239 8.2 1234.4 5 1220.5C-2.3 1188.6 -0.8 1138.3 9.1 1086.5C9.6 1083.8 10.5 1079 11.1 1076C12.1 1070.7 13 1066.5 14.9 1057.8C15.5 1055.4 16.8 1049.2 18 1044C20.5 1032.3 21.9 1026.5 23 1022C23.5 1020.1 24.3 1016.5 24.9 1014C25.4 1011.5 26.8 1005.5 28 1000.5C29.2 995.5 30.5 989.7 31 987.5C31.5 985.3 32.3 981.4 32.9 978.8C35.3 968.4 35.9 965.2 37 958C37.7 953.9 38.6 948.9 39 947C39.5 945.1 40.4 939.2 41 934C41.6 928.8 42.6 921.1 43.1 917C46 894.7 45.3 860.1 41.4 833C39.4 819.1 38.7 815.4 34.2 795C33.1 790.3 31.7 783.8 31 780.5C30.3 777.2 29 772 28.2 769C26.8 763.5 26 760.1 24.1 750C23.6 747 22.6 742.2 22 739.5C15.4 708.6 12 654.1 15 629C17.2 611.7 21.6 585.4 23.9 577C27.6 563.4 29.8 556 35.5 538.5C36.9 534.2 40.3 525.4 42.6 520.2C43.4 518.5 44.7 515.3 45.6 513.2C50.5 502 58.5 486.5 67.3 471C90.4 430.3 135 376.5 167.8 349.8C172 346.4 176.4 342.7 177.5 341.6C179.4 339.9 195.5 327.7 206.5 319.8C232.7 300.9 276.1 280.1 308 271C314.8 269.1 317.3 268.4 330.8 265.1C416.6 243.6 523 261.6 580.2 307.3C583.1 309.6 588 313.4 591 315.7C623 340 650.3 383.2 659.6 424.2C661.8 433.8 661.2 433.9 669.5 422.7C682.3 405.6 683.8 403.5 689.1 397.5C715.6 367.3 752.2 336.6 781.6 319.9C783.5 318.9 786.7 317 788.8 315.9C793.9 313 808.4 305.7 814.5 303C817.2 301.8 821.9 299.7 824.8 298.4C827.7 297.1 830.5 296 831 296C831.6 296 832.8 295.6 833.8 295C839.2 292 872 282.2 887.5 279.1C890.8 278.4 895.3 277.4 897.5 277C901.4 276.1 908.4 275.2 925.9 273C945.2 270.7 993.4 272.2 1017 275.9C1114.3 291.1 1189 346.3 1209.2 417.8C1211.8 427.1 1212 427.3 1214.9 422.7C1233.9 392.5 1273.4 353.8 1310 329.3C1331.8 314.8 1362.8 298.6 1378.6 293.5C1381.3 292.6 1384.4 291.5 1385.5 291C1397.4 285.6 1433.3 276.2 1454 273.1C1475 269.9 1480 269.6 1511.5 269.6C1547.5 269.6 1555.9 270.4 1583.5 275.9C1668.4 293 1732.5 341.3 1757.7 407C1759.1 410.6 1760.5 414.4 1761 415.5C1765.4 426.6 1769.8 446.4 1773.1 470.5C1774.7 481.9 1774.7 524.3 1773.1 537C1769 570.1 1763.9 595 1756.2 619.5C1755.1 622.8 1753.7 627.5 1753 630C1751 636.9 1743.7 658.9 1738 675C1735.1 683 1732.4 690.6 1732 692C1731.5 693.4 1729.3 699.7 1727 706C1714.3 741.5 1705.6 770.6 1701.1 792.5C1700.4 795.8 1699.5 800.3 1699 802.5C1698.1 806.4 1697.9 807.8 1695.9 819C1686.7 871.8 1688.8 923.4 1703 991C1708.8 1018.8 1713.1 1039.8 1714 1045C1714.5 1047.5 1715.3 1052.2 1716 1055.5C1718.2 1067 1720.7 1085.9 1722 1100.5C1722.5 1106.5 1723.3 1112.8 1723.6 1114.3C1725.5 1123.3 1723.8 1172.5 1720.9 1191C1718.5 1206.2 1712.9 1228.2 1709 1237.5C1708.6 1238.6 1707.6 1241.1 1706.9 1243C1703 1253.7 1694.2 1269.1 1686.8 1278.1C1678.3 1288.3 1662.6 1295.7 1645 1297.8C1628.6 1299.7 1137.5 1298 1127.3 1296C1097.6 1290.1 1080.3 1268.4 1068 1222C1066.8 1217.3 1065.6 1212.9 1065.4 1212.2C1064.5 1209.1 1063.2 1211.8 1060.6 1222.2C1048.9 1268.8 1035.6 1288.4 1011 1295.6C1000.7 1298.6 566.1 1299.1 554.1 1296.1C532.1 1290.6 516.4 1270.6 505.8 1234.3C503.6 1226.8 501.7 1225.3 501.3 1230.6C498.1 1269.5 483.2 1292.1 457.5 1296.8C450.4 1298.1 84 1299.3 74.5 1298.1ZM451.4 1071.5C459.9 1026.9 474.7 985.1 498.6 938.5C507.7 920.7 520.5 898 540.5 864C564.6 823.1 581.5 786.6 594 749C598.8 734.6 600.3 729.4 606.2 707C609.6 693.7 610.7 689.2 614.9 671.5C616 666.5 617.9 659.4 619.1 655.5C620.2 651.6 621.6 646.9 622.1 645C623.2 641.1 624.7 636.1 626.1 631.2C626.6 629.5 627.4 626.5 627.9 624.8C628.4 623 630.2 617.2 631.8 612C639.9 586.5 645.9 570.4 652.6 556.2C654.5 552.1 656 548.6 656 548.2C656 547.9 660.6 538.5 666.1 527.3C677.5 504.5 677.7 503.4 668.8 511.5C665.3 514.6 655.5 523.3 647 530.8C579.6 590.2 552 617.9 525.4 653C477.6 716.3 453.8 783.4 445 879.5C444.4 886.1 443.7 893.5 443.4 896C439.1 933.9 439.6 1011.7 444.5 1059.6C445.3 1068 446 1076.8 446 1079.3C446 1091.8 448.2 1088.7 451.4 1071.5ZM1042 1083.1C1042 1080.3 1043.2 1073.3 1045 1066C1045.5 1064.1 1046.4 1060.2 1047 1057.5C1049.8 1045.1 1050.2 1043.4 1051 1041C1051.4 1039.6 1052.2 1036.7 1052.8 1034.5C1056.2 1021.7 1059.5 1011.1 1063 1002.5C1063.4 1001.4 1065.3 996.7 1067 992C1068.8 987.3 1071.5 980.8 1073 977.5C1074.5 974.2 1077 968.6 1078.6 965C1085.5 949.6 1100.1 921.9 1115 896C1121.2 885.3 1127.5 874.2 1129 871.5C1130.6 868.8 1133.5 863.6 1135.4 860C1153.5 827.6 1167.8 793.6 1177.4 760.1C1184.5 735.6 1189.2 709.1 1195.5 658.5C1204.3 587.5 1213.9 548.5 1235.2 497.2C1238.7 488.6 1238.3 487.3 1233.8 492.5C1232 494.6 1226.7 500.6 1222 505.9C1211.4 517.9 1197.6 533.7 1188.5 544.5C1157.6 580.9 1154.1 585.1 1139.2 603.8C1120.8 627.2 1092.3 668.6 1088.3 678C1088 678.8 1086.4 681.3 1084.9 683.6C1083.4 685.9 1078.4 695.1 1073.8 704.1C1065.3 720.9 1063.8 724.1 1059.4 735.2C1058 738.7 1056.1 743.1 1055.3 745C1054.5 746.9 1053.4 749.4 1053 750.5C1049 760.6 1048 763.5 1048 764.6C1048 765.4 1047.6 766.8 1047.1 767.8C1044.7 772.4 1037.9 796.6 1035.2 810C1030.5 833.1 1029.3 842.8 1026.9 876.1C1024.4 910.7 1027.9 989 1034 1039C1034.6 1043.7 1035.5 1051.1 1036 1055.5C1036.5 1059.9 1037.6 1068.2 1038.4 1074C1039.2 1079.8 1039.9 1084.8 1040 1085.2C1040.1 1087.5 1042 1085.5 1042 1083.1ZM1896.5 1299.9C1857.5 1299.6 1823.5 1298.8 1821 1298.3C1787.5 1291.2 1771 1270.6 1765.1 1228.5C1762.8 1212.4 1761.7 1192.3 1762.4 1179.7C1762.8 1172.4 1763.3 1160.4 1763.5 1153C1763.8 1145.6 1764.3 1136.7 1764.5 1133.3C1764.8 1129.9 1765.2 1121.6 1765.5 1114.8C1765.7 1108 1766.5 1088.8 1767.1 1072C1768.3 1040.5 1768.1 1017.6 1766 945C1764.8 901.7 1765.2 851.4 1767 820.5C1769.4 780.7 1774.1 738.1 1779 711.5C1779.5 708.8 1780.4 703.6 1781 700C1782.3 692.6 1783.7 685.4 1785 679.5C1785.4 677.3 1786.4 672.8 1787.1 669.5C1788.3 663.7 1794.2 639.7 1796 633.5C1796.9 630.4 1798.5 624.8 1799.9 619.5C1800.4 617.9 1801.5 614.2 1802.4 611.5C1803.3 608.8 1804.5 604.9 1805.1 603C1805.7 601.1 1807 597.1 1808.1 594.2C1809.1 591.4 1810.9 586.4 1812.1 583.2C1813.3 580.1 1814.6 576.6 1815 575.5C1815.4 574.4 1816.6 571.5 1817.5 569C1818.4 566.5 1819.9 562.9 1820.7 561C1821.5 559.1 1822.8 556.1 1823.5 554.5C1833.9 529.8 1849.4 500.4 1863.9 478C1899 423.6 1940.1 386.8 1996.5 359.5C2014.6 350.7 2037.5 341.8 2052 337.8C2053.9 337.3 2057.1 336.4 2059 335.9C2083.7 328.7 2117.3 324 2143.4 324C2273.3 324 2333.9 402.3 2298.5 524.5C2268.6 627.4 2258.8 714 2266 813.5C2268.1 842.9 2270.3 869.9 2273 898C2285.9 1033.4 2287.5 1130.5 2277.9 1207C2270.8 1263.9 2256.3 1289.5 2226.5 1297.6C2214.5 1300.9 2094.8 1301.7 1896.5 1299.9ZM1895.3 934.6C1915.5 907.4 1938.1 886.5 1976.8 859C2035.1 817.5 2041.8 812 2066.1 786.3C2090.5 760.5 2111.8 725.8 2134.6 675C2150.8 638.7 2172.7 600.6 2196 568C2215.3 540.9 2219 534.5 2212.2 539.7C2199.8 549.4 2153.8 579.7 2122 599.3C2072.2 629.9 2035.2 660.2 2006 694C2002.4 698.1 1999 702 1998.4 702.7C1973.9 728.7 1931.2 798.1 1913.6 840.4C1901.1 870.4 1882.4 937.6 1883 949.9C1883.1 950.8 1886.5 946.5 1895.3 934.6ZM2898.5 1303.5C2897.9 1303.3 2792.2 1302.9 2663.5 1302.6C2413.9 1302.1 2421.5 1302.2 2402.1 1297.4C2360.2 1286.9 2326.8 1251.1 2317.5 1207C2297.9 1113.9 2349.8 1031.7 2448.4 999.6C2460.6 995.6 2464.8 994.4 2472 992.9C2475 992.3 2479.3 991.4 2481.5 991C2483.7 990.5 2488.7 989.6 2492.5 989C2496.3 988.4 2500.8 987.7 2502.5 987.4C2512.1 985.7 2533.2 984 2544.2 984C2551.4 984 2557 983.6 2557 983.1C2557 982.2 2554.7 981.6 2540.2 978.9C2508.5 973 2462.6 955.8 2433.8 939.2C2332.1 880.3 2284.6 767.3 2306.4 636.1C2322.7 538.6 2373.5 451.1 2451.5 386.2C2472.8 368.4 2524.6 332 2528.5 332C2528.7 332 2531.7 330.3 2535.1 328.1C2552.5 317.6 2585.4 301.2 2604 293.8C2608.1 292.2 2613.1 290.2 2615 289.3C2616.9 288.5 2619.5 287.4 2620.8 286.9C2622 286.4 2624 285.6 2625.2 285.1C2626.5 284.6 2630.2 283.2 2633.5 282C2636.8 280.8 2640.4 279.4 2641.5 278.9C2644 277.9 2658.5 273 2662.5 271.9C2664.2 271.5 2667.1 270.7 2669 270.1C2695.5 262.8 2693.5 263.3 2714 259C2726.4 256.4 2734.9 255.1 2760 252C2834 242.7 2907.1 248.2 2981 268.4C2994.6 272.1 3018.7 280.5 3028.5 285C3030.8 286 3035.1 287.9 3038.1 289C3047.3 292.7 3072.9 306.2 3087.1 315C3132 342.8 3177 388.1 3200.1 428.7C3213.8 452.6 3223.5 474.2 3228 490.5C3228.5 492.1 3229.9 497.3 3231.3 502C3234.8 514.3 3236.5 522.6 3239.2 541C3240.9 552.5 3240.9 594 3239.2 605C3236.8 620.6 3234.3 632.4 3231.3 643C3229.9 647.7 3228.5 652.9 3228 654.5C3226.4 660.2 3224 667.2 3221 674.5C3220.6 675.6 3219.4 678.5 3218.5 681C3217.6 683.5 3216.2 687.1 3215.3 689C3214.5 690.9 3213.4 693.4 3213 694.5C3212.5 695.6 3209.8 701.4 3207.1 707.3C3204.3 713.3 3202 718.3 3202 718.5C3202 718.8 3200.9 721.3 3199.6 724.2C3193.2 738.1 3187.1 755.5 3185.2 765C3180.9 785.9 3180.2 791.7 3179.6 806.5C3179 819 3180.1 843.8 3181.9 862.5C3187.1 914.5 3188.4 939 3188.4 984.5C3188.5 1030.6 3187.7 1042.3 3182.8 1073C3181.6 1080.9 3177.3 1102.2 3176.1 1107C3174.5 1112.9 3170.9 1126.3 3170 1129.5C3168.8 1134 3164.1 1147.2 3163 1149.2C3162.4 1150.2 3162 1151.4 3162 1152C3162 1152.5 3160.7 1155.9 3159 1159.5C3157.3 1163.1 3156 1166.3 3156 1166.5C3156 1168 3144.8 1190 3139.6 1198.5C3104.6 1256.7 3050.1 1296.1 2996.5 1301.9C2988.1 1302.8 2900.7 1304.2 2898.5 1303.5ZM2529.6 1082.6C2548.8 1073.2 2557.4 1069.6 2575.5 1063.6C2592.5 1058 2592.3 1058 2624.5 1051C2628.9 1050 2636.9 1048.6 2647.5 1047C2651.3 1046.4 2656.5 1045.5 2659 1045C2661.5 1044.6 2666.9 1043.7 2671 1043.1C2684.4 1041.1 2704.4 1037.2 2713 1035C2714.9 1034.5 2718.8 1033.6 2721.5 1032.9C2727.4 1031.6 2730.2 1030.8 2739 1028C2742.6 1026.9 2747.1 1025.5 2749 1024.9C2763.5 1020.6 2787.1 1010 2801 1001.6C2844.4 975.5 2878.3 939.1 2916.5 877.5C2920.2 871.5 2926.6 861.2 2930.7 854.7C2934.7 848.2 2938 842.5 2938 842C2938 840.5 2936.4 840.8 2935 842.5C2931.2 847.1 2901.1 866.2 2881.7 876.5C2856.4 889.8 2841.5 895.6 2775 917.7C2709.7 939.4 2674.1 954 2642.8 971.9C2640.7 973 2637.3 975 2635.2 976.1C2593.3 999.8 2549.2 1039.9 2523 1078.4C2514.9 1090.3 2514.5 1090 2529.6 1082.6ZM2638.3 778.2C2653.5 762.4 2672.4 746.8 2689.5 735.8C2704.5 726.2 2708.3 723.8 2711.6 721.9C2763.7 692.4 2788 675 2815 648C2845.6 617.4 2860 595.9 2889.3 536.9C2897.9 519.6 2906.1 503.5 2907.6 501C2915.5 487.3 2919.2 481.3 2927.2 469.5C2935.8 456.7 2945.3 443.6 2953.9 432.6C2960.1 424.6 2958.9 424.8 2944.4 434.1C2917.5 451.1 2888.9 467.7 2850.8 488.4C2728.7 554.4 2666.1 633.9 2629.1 770C2626.7 778.5 2624.4 786.8 2623.9 788.4C2622.6 792.7 2624 793.7 2626.8 790.4C2628.1 788.8 2633.3 783.3 2638.3 778.2ZM3369.4 1302.4C3305.8 1294.7 3250.9 1255.5 3224 1198.6C3214.1 1177.5 3211.8 1171.9 3208.5 1159.5C3207.6 1156.2 3206.4 1151.9 3205.8 1150C3201 1132.7 3198.1 1105.2 3198 1076.5C3198 1049.5 3199.9 1031.3 3205 1009.2C3205.6 1006.9 3206.5 1002.9 3207.1 1000.2C3207.7 997.6 3208.5 994.4 3209 993C3209.4 991.6 3210.3 988.5 3211 986C3215.3 970.7 3219.9 958.4 3227.5 941.5C3262.8 862.8 3336.4 790.9 3421 752.2C3424.6 750.6 3429.8 748.2 3432.5 747C3435.2 745.8 3439.8 743.8 3442.5 742.5C3449.2 739.5 3454.6 737.7 3466.6 734.5C3472 733 3479 731.2 3482 730.3C3487.7 728.8 3490.6 728 3500 726C3503 725.3 3507.3 724.4 3509.5 723.9C3517.7 722.1 3545.8 717.2 3561 715C3565.1 714.4 3571 713.5 3574 713C3577 712.5 3584 711.6 3589.5 711C3595 710.4 3601.3 709.7 3603.5 709.4C3605.7 709.1 3611.8 708.4 3617 708C3622.2 707.5 3630.6 706.6 3635.5 706C3640.4 705.4 3648.3 704.5 3653 704C3681.1 701 3705.9 696.9 3727 692C3730.4 691.2 3743.5 687.7 3749.5 686C3763.7 682 3788.3 671.4 3800.9 663.8C3804.3 661.7 3807.4 660 3807.6 660C3807.9 660 3811.6 657.7 3815.8 654.8C3850 632 3883.6 595.1 3912.9 548.5C3915.3 544.6 3919.3 538.5 3921.7 534.8C3927.8 525.2 3927 524.1 3918.9 531.4C3886.9 560.2 3836.3 588.1 3787 604.3C3761.6 612.6 3752.4 615.5 3743.2 618.1C3741.5 618.6 3738.5 619.4 3736.8 619.9C3735 620.4 3729.9 621.8 3725.5 623C3721.1 624.2 3716.2 625.5 3714.5 626C3712.8 626.5 3708.1 627.8 3704 628.9C3696.4 630.9 3689.7 632.7 3679.2 635.6C3676.1 636.5 3671.9 637.6 3670 638C3664.4 639.3 3655 641.9 3648.5 644C3645.2 645 3635.1 648.2 3626 651C3597.4 660 3567.9 670.3 3562.8 673.1C3561.8 673.6 3560.6 674 3560 674C3559.4 674 3556.8 675 3554.2 676.1C3548.7 678.6 3543.2 681 3537 683.6C3530.5 686.4 3494.5 704.6 3487.5 708.8C3484.2 710.7 3480.2 713.1 3478.5 714C3476.8 715 3472.6 717.5 3469 719.7C3461.1 724.5 3455.8 725.7 3433.8 727.2C3416 728.5 3403.1 727.3 3384 722.8C3342.4 712.9 3306.4 681.5 3293 643.5C3288.9 631.9 3288.2 629.4 3286.2 621C3272.6 563.1 3295.5 501.8 3355 437.2C3360.9 430.8 3367.3 424.2 3369.1 422.6C3371 421 3376.4 416 3381.1 411.5C3401.3 392.5 3464.8 346 3470.7 346C3471 346 3472.4 345.2 3473.8 344.2C3479.6 340.1 3515.8 321.4 3529 315.6C3532.6 314 3537.9 311.7 3540.8 310.4C3543.7 309.1 3546.3 308 3546.5 308C3546.8 308 3549.2 307.1 3551.8 305.9C3559.3 302.6 3560.2 302.2 3565 300.6C3567.5 299.8 3573.3 297.7 3578 296C3590.4 291.4 3593.9 290.3 3600 288.6C3603 287.8 3610.9 285.6 3617.5 283.7C3629.7 280.2 3659.9 273 3670 271.1C3675.2 270.2 3682.8 268.9 3695 267C3701 266 3711.5 264.7 3725.5 263.1C3730.4 262.5 3739.4 261.5 3745.5 260.8C3759.6 259.2 3831.2 259.3 3846.5 260.9C3874.4 263.9 3890.1 266 3910 269.5C3931.3 273.3 3979.9 287.3 3996.5 294.5C3998.2 295.2 4001.1 296.4 4003 297.3C4015.7 302.7 4021 305.1 4033 311.2C4114.7 352.1 4170.2 412.6 4204.2 497.9C4215.2 525.5 4224.1 556.3 4229.9 586.5C4230.9 592 4232.3 600.3 4233 605C4233.6 609.7 4234.5 616 4235 619C4236.2 626.6 4237.7 641.1 4239.1 657C4240.7 676.2 4239.7 738.8 4237.4 765.5C4234.5 798.4 4234.8 869 4237.9 893C4241.9 924.2 4245.6 942.7 4254.1 973.5C4256.3 981.2 4258.5 989.3 4259.1 991.5C4259.7 993.7 4260.6 996.6 4261 998C4261.4 999.4 4262.3 1003 4262.9 1006C4264.3 1012.4 4265.6 1018.3 4267 1024.2C4270.6 1039.6 4273.4 1056.3 4276.1 1078C4281.8 1124.3 4282.2 1196 4276.9 1229C4269.9 1272.9 4254.8 1293.4 4223.5 1301.7C4215.3 1303.8 3948.5 1304.2 3931 1302.1C3907.7 1299.2 3893.7 1291.7 3884.1 1276.9C3880.3 1271.2 3874 1253.4 3874 1248.7C3874 1246.2 3874.2 1246 3859.8 1260.6C3836.7 1284.3 3819.1 1296.6 3801 1301.7C3792.3 1304.1 3389 1304.8 3369.4 1302.4ZM3594 1104.6C3603.8 1101.4 3615.7 1096.9 3624 1093.3C3625.9 1092.5 3629 1091.1 3630.8 1090.4C3638.5 1087.1 3642.2 1085.4 3654.5 1079.3C3667.9 1072.8 3671 1071.1 3682.7 1063.9C3686.4 1061.6 3691.1 1058.8 3693 1057.7C3750.9 1023.7 3797.7 959.5 3820 883.5C3836.1 828.7 3841.6 813 3852.2 791.9C3855.4 785.5 3858 779.9 3858 779.5C3858 778.1 3843.9 784.2 3816.5 797.6C3744.1 832.9 3678.7 889.4 3645.4 945.4C3643.8 948.2 3641.3 952.4 3639.8 954.9C3635.7 961.7 3624.6 984.5 3621 993.5C3616.5 1004.6 3611.4 1018.7 3608 1029C3594.3 1071.4 3589.5 1085.6 3586.5 1092.5C3585.2 1095.4 3581 1107.1 3581 1107.7C3581 1108.5 3584.4 1107.7 3594 1104.6Z"/></svg><button class="runaway" type="button" data-runaway aria-label="Tocar la miga"><svg aria-hidden="true"><use href="#bug"/></svg></button></div>
+</footer>
+
+<a class="btn yolk dock" data-dock href="#encargar">Encargar para el finde</a>
 </body>
 </html>
